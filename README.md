@@ -2,7 +2,7 @@
 
 ToolMate is a neighbourhood tool share platform. Verified residents of one compound can list, search, borrow and lend household tools.
 
-This repository holds the integrated Software Requirements Specification (SRS), version 2.0, 30 December 2026. It is a requirements project, so it contains a document and no source code.
+This repository holds the integrated Software Requirements Specification (SRS), version 2.2, 30 December 2026. It is a requirements project, so it contains a document and no source code.
 
 ## The document
 
